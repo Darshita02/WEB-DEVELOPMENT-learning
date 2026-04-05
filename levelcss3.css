@@ -1,0 +1,35 @@
+div {
+    height: 100px;
+    width: 100px;
+     background-color: rgb(146, 207, 60);
+    border: 2px solid black;
+    display: inline-block;
+}
+/*#box1 {
+    position: static;
+}
+#box2 
+{
+    position: relative;
+    top: 20px;
+    left: 10px;
+    z-index: 2;
+}
+#box3 {
+    position: sticky;
+    top: 500px;
+    left: 20px;
+}
+#box4 {
+    position: fixed;
+    top: 50px;
+    z-index: 5;
+}*/
+#box1 {
+    background-image: url(image.jpeg.jpg);
+    background-size: cover;
+}
+
+
+
+

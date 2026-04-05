@@ -1,0 +1,70 @@
+ h1 {
+    color:rgb(241, 125, 9);
+ }
+ h2 {
+    color: rgb(89, 233, 233);
+ }
+p {
+    color: rgb(189, 224, 52);
+}
+button {
+    background-color: chartreuse;
+    color: red;
+}
+body {
+    background-color: rgb(10, 16, 144);
+}
+
+#box {
+    background-color: brown;
+}
+
+.no {
+    color: red;
+}
+button {
+    color: green;
+}
+
+p {
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+h4 {
+    text-align:center;
+}
+.yes {
+    text-align: center;
+    text-decoration: red wavy underline;
+}
+
+#noo {
+    font-weight: lighter;
+}
+#nooo {
+    font-weight: normal;
+}
+#noooo {
+    font-weight: bold;
+}
+#nooooo {
+    font-weight: bolder;
+}
+
+#class {
+    font-size: 40px;
+}
+#class2{
+    font-size: 20px;
+    text-transform: uppercase;
+}
+
+#class3 {
+    font-size: 7px;
+}
+
+
+
+
+
+

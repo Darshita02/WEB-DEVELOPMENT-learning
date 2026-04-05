@@ -1,0 +1,42 @@
+ /*div {
+    height: 100px;
+    width: 100px;
+    background-color: pink;
+   /* border-width: 10px;
+    border-color: aqua;
+    border-style: dashed;
+    border: 5px aqua double;
+    border-radius: 10px;
+    padding: 25px;
+    margin: 25px;
+ }
+ h1 {
+    width: 500px;
+    height: 100px;
+    background-color: rgb(32, 163, 167);
+    text-align: center;
+ }*/
+amazon navigation bar 
+ *{
+    padding: 0px;
+    margin: 0px;
+  color: white;
+ }
+#navbar {
+    height: 60px;
+    background-color: #0f1111;
+}
+button {
+    background-color: #f08804;
+   
+}
+#logo {
+    color: #f08804;
+    font-size: 25px;
+}
+
+a {
+    margin-right: 200px;
+    text-decoration: none;
+    color: white;
+}
